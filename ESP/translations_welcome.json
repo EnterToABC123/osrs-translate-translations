@@ -31,5 +31,8 @@
   "We're back with more Gathering QoL! Daeyalt Shards & Essence, Poison Dynamite and more got some handy improvements. Plus, the Dog Shelter's good bois officially received their player-given names!": "¡Estamos de vuelta con más <col=770072>mejoras de calidad de vida para Gathering</col>! <col=2f2fff>Daeyalt Shards & Essence</col>, <col=00600c>Poison Dynamite</col> y mucho más recibieron mejoras muy útiles. ¡Además, los <col=731d1d>buenos chicos</col> del Dog Shelter recibieron oficialmente los <col=efefef>nombres dados por los jugadores</col>!",
   "The Summer Sweep Up continues, with improvements to Hunter, Guardians of the Rift, Tempoross, Coral and more! We've also got Wyrmscraig and various miscellaneous changes.": "¡La Summer Sweep Up continúa, con mejoras en Hunter, Guardians of the Rift, Tempoross, Coral y más! También tenemos Wyrmscraig y varios cambios diversos.",
   "Ready to get buzz ing? Quest Month continues with two new surprise quests! Plus TFA encounter and loot balancing changes.": "¿Listo para ponerte en marcha? ¡El Quest Month continúa con dos nuevas quests sorpresa! Además, cambios de equilibrio en el encuentro y el botín de TFA.",
-  "Membership: [number] days left": "Membresía: quedan [number] días"
+  "Membership: [number] days left": "Membresía: quedan [number] días",
+  "Quest Month brings two more surprise quests to discover! Practice Mode for TFA is also here, alongside a new batch of tweaks.": "¡El Quest Month trae dos quests sorpresa más por descubrir! También llega el modo práctica de TFA, junto con un nuevo lote de ajustes.",
+  "You have [number] unread message in your inbox.": "Tienes<br>[number] mensaje<br>sin leer en<br>tu buzón.",
+  "You have [number] unread messages in your inbox.": "Tienes<br>[number] mensajes<br>sin leer en<br>tu buzón."
 }
