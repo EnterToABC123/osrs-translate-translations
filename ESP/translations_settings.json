@@ -1087,5 +1087,6 @@
   "Show warning when a sell offer price is too low in the Grand Exchange": "Avisar si una oferta de venta en el Grand Exchange es demasiado baja",
   "When enabled, shows a warning when placing a sell offer that is lower than 10% of the guide price.": "Si está activado, avisa al poner una oferta de venta por debajo del 10% del precio de referencia.",
   "Hardcore Worlds death broadcast minimum level": "Nivel mínimo para avisos de muerte en Hardcore Worlds",
-  "Set the minimum level a player must have for their death broadcast to be sent to you.": "Elige el nivel mínimo que debe tener un jugador para que te llegue el aviso de su muerte."
+  "Set the minimum level a player must have for their death broadcast to be sent to you.": "Elige el nivel mínimo que debe tener un jugador para que te llegue el aviso de su muerte.",
+  "Housing Security System": "Sistema de seguridad de la casa"
 }
