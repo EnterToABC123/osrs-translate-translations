@@ -1088,5 +1088,8 @@
   "When enabled, shows a warning when placing a sell offer that is lower than 10% of the guide price.": "Si está activado, avisa al poner una oferta de venta por debajo del 10% del precio de referencia.",
   "Hardcore Worlds death broadcast minimum level": "Nivel mínimo para avisos de muerte en Hardcore Worlds",
   "Set the minimum level a player must have for their death broadcast to be sent to you.": "Elige el nivel mínimo que debe tener un jugador para que te llegue el aviso de su muerte.",
-  "Housing Security System": "Sistema de seguridad de la casa"
+  "Housing Security System": "Sistema de seguridad de la casa",
+  "Shipyard": "Astillero",
+  "To search for a setting, type what setting you are looking for. The menu will update based on what you have typed into the search bar. You can press the DEL key to clear your current search text. To cancel the search, select one of the settings tabs.": "Para buscar un ajuste, escribe lo que buscas. El menú se actualizará según lo que escribas en la barra de búsqueda. Pulsa SUPR para borrar el texto de búsqueda. Para cancelar la búsqueda, elige una de las pestañas de ajustes.",
+  "Your search for '[value]' returned too many results. Please try refining your search to narrow down the results.": "Tu búsqueda de '[value]' tiene demasiados resultados. Prueba a afinar la búsqueda para reducirlos."
 }

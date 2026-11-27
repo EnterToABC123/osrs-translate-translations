@@ -1605,5 +1605,10 @@
   "Watch": "Ver",
   "Unlock hint": "Desbloquear pista",
   "Single Mode": "Modo individual",
-  "Add to playlist [number]": "Añadir a la lista [number]"
+  "Add to playlist [number]": "Añadir a la lista [number]",
+  "Assign": "Asignar",
+  "Unassign": "Quitar puesto",
+  "Skull": "Calavera",
+  "Shuffle Mode": "Modo aleatorio",
+  "Clear target": "Quitar objetivo"
 }
