@@ -152241,5 +152241,8 @@
   "First port side [value] salvaging hook ([value]).": "Primer gancho de rescate de [value] a babor ([value]).",
   "Second port side [value] salvaging hook ([value]).": "Segundo gancho de rescate de [value] a babor ([value]).",
   "Cast teleport anyway": "Teletransportarse igualmente",
-  "This bottle contains: [value]": "Esta botella contiene: [value]"
+  "This bottle contains: [value]": "Esta botella contiene: [value]",
+  "Rotate anticlockwise": "Girar en sentido antihorario",
+  "Rotate clockwise": "Girar en sentido horario",
+  "Swipe": "Deslizar"
 }
