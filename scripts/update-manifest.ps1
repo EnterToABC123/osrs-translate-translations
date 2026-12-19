@@ -5,7 +5,7 @@ param(
 
     [string] $Revision,
 
-    [string] $Repository = 'walterrezende12-tech/osrs-translate-translations'
+    [string] $Repository = 'EnterToABC123/osrs-translate-translations'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -60,13 +60,34 @@ if ($languages.Count -eq 0) {
     throw 'Nenhuma pasta de idioma encontrada.'
 }
 
-$manifest = [ordered]@{
-    schemaVersion = 1
-    version = $Version
-    languages = $languages
+# El JSON se escribe a mano con sangría de 2 espacios: ConvertTo-Json de Windows PowerShell 5.1 alinea
+# las columnas de forma distinta a PowerShell 7 y cambiaba todas las líneas del manifiesto en cada versión.
+# (Las URL, versiones, nombres de carpeta y hashes no llevan comillas ni barras invertidas: se validan arriba.)
+$lines = New-Object System.Collections.Generic.List[string]
+$lines.Add('{')
+$lines.Add('  "schemaVersion": 1,')
+$lines.Add("  ""version"": ""$Version"",")
+$lines.Add('  "languages": {')
+$languageNames = @($languages.Keys)
+for ($l = 0; $l -lt $languageNames.Count; $l++) {
+    $languageName = $languageNames[$l]
+    $lines.Add("    ""$languageName"": {")
+    $lines.Add('      "files": {')
+    $fileNames = @($languages[$languageName].files.Keys)
+    for ($f = 0; $f -lt $fileNames.Count; $f++) {
+        $entry = $languages[$languageName].files[$fileNames[$f]]
+        $lines.Add("        ""$($fileNames[$f])"": {")
+        $lines.Add("          ""url"": ""$($entry.url)"",")
+        $lines.Add("          ""sha256"": ""$($entry.sha256)""")
+        $lines.Add('        }' + $(if ($f -lt $fileNames.Count - 1) { ',' } else { '' }))
+    }
+    $lines.Add('      }')
+    $lines.Add('    }' + $(if ($l -lt $languageNames.Count - 1) { ',' } else { '' }))
 }
-
-$json = ($manifest | ConvertTo-Json -Depth 8) -replace "`r`n", "`n"
+$lines.Add('  }')
+$lines.Add('}')
+$json = $lines -join "`n"
+$null = $json | ConvertFrom-Json  # comprobación: el resultado tiene que ser JSON válido
 $manifestPath = Join-Path $repositoryRoot 'manifest.json'
 $utf8WithoutBom = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText($manifestPath, "$json`n", $utf8WithoutBom)
