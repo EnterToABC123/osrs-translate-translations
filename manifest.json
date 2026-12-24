@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.24.1-es",
+  "version": "2026.12.24.2-es",
   "languages": {
     "ESP": {
       "files": {
         "translations.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations.json",
-          "sha256": "d7fa05b157cdd4bff6dc19d417fc7def8ec579c20b1fb43473287789a6fcfa4f"
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations.json",
+          "sha256": "90a4ca274179a8d1decfd6843dcdca1f6e416c8a3f8bc6e3149adde057e66208"
         },
         "translations_skills.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_skills.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_skills.json",
           "sha256": "e2b89948a295f0b69415681f85a2789a5253ef8b42c533ac7bac4fa1c5745f5d"
         },
         "translations_quests.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_quests.json",
-          "sha256": "d8e1ea9f22ca55ba9d0487fc85a824826cfdde7016ca6fe996f14a4de467ada1"
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_quests.json",
+          "sha256": "32a57c99265b948ff0729ebf89acfc508d8a878cbb675f6ac65f2160ee6e113e"
         },
         "translations_items.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_items.json",
-          "sha256": "86037d9dbcf99b8541629fdac1c07d7467d06f3851acf03ca4e0971558c940ee"
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_items.json",
+          "sha256": "743150d7b32e73156fe3b3f58e8fbfef7f207a6200fec31e08b0ec2af0b9d5c1"
         },
         "translations_menu.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_menu.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_menu.json",
           "sha256": "a2ec8da69152dd101bca46ef3ca0debb0c5850d2038cb03d5b084daa1b3601f7"
         },
         "translations_overhead.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_overhead.json",
-          "sha256": "ab4d0d83aeec327ec278aae8ed78cd5bde9c808890fdcd3591c550d2ee1e15f9"
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_overhead.json",
+          "sha256": "2767d4ed2be5597655d48584ce9312c695606cbf5d474e52299e9560b79ee4de"
         },
         "translations_game_message.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_game_message.json",
-          "sha256": "9814a68206447e50c49bd7349e5c66626b018235c194cf0d90a12b5e25c54de8"
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_game_message.json",
+          "sha256": "0f22316e6e273db57055cf379eaeacfe2d8d2b45e0362880a4f548a25db5e646"
         },
         "translations_welcome.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_welcome.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_welcome.json",
           "sha256": "ee3a7920685934c3eeed824856168eb00467dc51476be57f2e425422dc709caa"
         },
         "translations_settings.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/ESP/translations_settings.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/ESP/translations_settings.json",
           "sha256": "50ddfce8755f0fd4125e520c52d0f0fcfce389540efa01abe48bf93151553174"
         }
       }
@@ -45,39 +45,39 @@
     "pt-BR": {
       "files": {
         "translations.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations.json",
           "sha256": "189739381ee74879a1c78f33d81dab0da6120c4e2a4b7807db5357228e0f49a3"
         },
         "translations_skills.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_skills.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_skills.json",
           "sha256": "6ba2e338fee5b2f8f9ed54101492dc65b845b2705e758522207098f26239b26d"
         },
         "translations_quests.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_quests.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_quests.json",
           "sha256": "13c945c69e58934589c38903cc8ef1325e27294d155fe1f2f0437e72953cf0bb"
         },
         "translations_items.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_items.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_items.json",
           "sha256": "0454748a686f40c4e773a33ef6a3bc9ad2c25ed978a95853914c1e075f54b198"
         },
         "translations_menu.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_menu.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_menu.json",
           "sha256": "2ff297cdabab1003ef46fa334092bacafd9a32972119f264f0489ce2e2f0d63d"
         },
         "translations_overhead.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_overhead.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_overhead.json",
           "sha256": "e7d86b38ce187db4f68bb81d63cbe9e70d39a9ac18f38a88e21085143ab081fd"
         },
         "translations_game_message.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_game_message.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_game_message.json",
           "sha256": "8292eb06ccf0fdc14870bc4ff3a62c8784426fba16aff4d3bdcea365a804ec86"
         },
         "translations_welcome.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_welcome.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_welcome.json",
           "sha256": "f29d54e889931c13a7a391bc7676024ac2fdea32ec5cb47beb5be9cb09b1f678"
         },
         "translations_settings.json": {
-          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/26303780196d70f5b8f91c478437586dcc048a9f/pt-BR/translations_settings.json",
+          "url": "https://raw.githubusercontent.com/EnterToABC123/osrs-translate-translations/e0bd184cb251b284cd42bd47c74ef84bec671096/pt-BR/translations_settings.json",
           "sha256": "18119472875c3a0d9d65941001321fe80a15dd38ecd72e1b04b4f13e62cff306"
         }
       }
