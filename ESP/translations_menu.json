@@ -1643,5 +1643,20 @@
   "Clear-debris": "Quitar escombros",
   "Jump-down": "Saltar abajo",
   "Take-All": "Tomar todo",
-  "Unhide": "Mostrar"
+  "Unhide": "Mostrar",
+  "Store-X": "Guardar-X",
+  "Store-5": "Guardar-5",
+  "Store-1": "Guardar-1",
+  "Close dropdown": "Cerrar lista",
+  "Deposit All from Inventory": "Depositar todo el inventario",
+  "Swim-to": "Nadar hasta",
+  "Withdraw-Notes": "Retirar como notas",
+  "Remove-All-Placeholders": "Quitar todos los marcadores",
+  "Remove-Placeholder": "Quitar marcador",
+  "Reanimate": "Reanimar",
+  "Check runes": "Ver runas",
+  "Hasty-rummage": "Rebuscar rápido",
+  "Fish-in": "Pescar en",
+  "Open Log": "Abrir registro",
+  "Contact Master": "Contactar al maestro"
 }
